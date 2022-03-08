@@ -3,10 +3,10 @@
 </div>
 
 <ul>
-    <li><a href="#video_output_format">Video Output Format</a></li>
+<!--    <li><a href="#video_output_format">Video Output Format</a></li> -->
     <li><a href="#process_upload">Video Processing</a></li>
     <li><a href="#tool_video_thumb">Make Video Thumbnails with</a></li>
-    <li><a href="#flv_metadata">Metadata</a></li>
+<!--    <li><a href="#flv_metadata">Metadata</a></li> -->
     <li><a href="#process_notify_user">Notify user after processing</a></li>
     <li><a href="#video_flv_delete">Delete FLV from Server</a></li>
     <li><a href="#guest_upload">Allow Guest Uploads</a></li>
@@ -17,7 +17,7 @@
 </ul>
 
 
-<a href="#video_output_format" id="video_output_format">
+<!-- <a href="#video_output_format" id="video_output_format">
     <h3>Video Output Format:</h3>
 </a>
 <blockquote>
@@ -25,7 +25,7 @@
         Values: MP4/FLV<br>
         Uploaded videos will convert to the selected format.
     </small>
-</blockquote>
+</blockquote> -->
 
 <a href="#process_upload" id="process_upload">
     <h3>Video Processing:</h3>
@@ -44,7 +44,7 @@
     </small>
 </blockquote>
 
-<a href="#flv_metadata" id="flv_metadata">
+<!-- <a href="#flv_metadata" id="flv_metadata">
     <h3>Metadata:</h3>
 </a>
 <blockquote>
@@ -52,7 +52,7 @@
         Values: yamdi/ flvtool/ None<br>
         Tool to find video meta data.
     </small>
-</blockquote>
+</blockquote> -->
 
 <a href="#process_notify_user" id="process_notify_user">
     <h3>Notify user after processing:</h3>
