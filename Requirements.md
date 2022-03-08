@@ -1,6 +1,6 @@
 ====================================================================
 ````````````````````````````````````````````````````````````````````
-**`FreeTubeSite Requirements`**
+**FreeTubeSite Requirements**
 ````````````````````````````````````````````````````````````````````
 * PHP 7.1.8 or higher
 * MySQL (Version 5.6.37 or higher)
@@ -22,7 +22,7 @@ AllowOverride All
 
 ====================================================================
 ````````````````````````````````````````````````````````````````````
-<B>## **PHP Configuration** *Most PHP Installs Do Not Need To Be Changed And Will Work Fine* </B>
+**PHP Configuration** *Most PHP Installs Do Not Need To Be Changed And Will Work Fine*
 ````````````````````````````````````````````````````````````````````
 * safe_mode = off
 * register_globals = off
@@ -39,7 +39,7 @@ AllowOverride All
 
 ====================================================================
 ````````````````````````````````````````````````````````````````````
-Web Server
+**Web Server Requirements**
 ````````````````````````````````````````````````````````````````````
 * You must have a VPS OR Dedicated Server with Linux 64 bit. For small/test sites, Some shared hosting may work IF the requirements above are installed AND you can change the PHP settings.
 * Bare LAMP Linux server with FFMPEG & mplayer + Mencoder works fine.
