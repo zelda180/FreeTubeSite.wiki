@@ -1,7 +1,7 @@
-========================================================================================
-````````````````````````````````````````````````````````````````````````````````````````
-## **FreeTubeSite Requirements**
-````````````````````````````````````````````````````````````````````````````````````````
+====================================================================
+````````````````````````````````````````````````````````````````````
+**`FreeTubeSite Requirements`**
+````````````````````````````````````````````````````````````````````
 * PHP 7.1.8 or higher
 * MySQL (Version 5.6.37 or higher)
 * MySQLi (http://www.php.net/manual/en/book.mysqli.php) *Comes With Most PHP Installs*
@@ -20,10 +20,10 @@ AllowOverride All
 * qt-faststart (http://ffmpeg.org/doxygen/trunk/qt-faststart_8c_source.html) (INCLUDED WITH SCRIPT)
 * mplayer + Mencoder (http://www.mplayerhq.hu/design7/dload.html) *Optional But Recommended*
 
-========================================================================================
-````````````````````````````````````````````````````````````````````````````````````````
-## **PHP Configuration** *Most PHP Installs Do Not Need To Be Changed And Will Work Fine*
-````````````````````````````````````````````````````````````````````````````````````````
+====================================================================
+````````````````````````````````````````````````````````````````````
+<B>## **PHP Configuration** *Most PHP Installs Do Not Need To Be Changed And Will Work Fine* </B>
+````````````````````````````````````````````````````````````````````
 * safe_mode = off
 * register_globals = off
 * open_basedir = (no value)
@@ -37,10 +37,10 @@ AllowOverride All
 * file_uploads = On
 * session.gc_maxlifetime = 14000 (or more)
 
-========================================================================================
-````````````````````````````````````````````````````````````````````````````````````````
-## ** Web Server**
-````````````````````````````````````````````````````````````````````````````````````````
+====================================================================
+````````````````````````````````````````````````````````````````````
+Web Server
+````````````````````````````````````````````````````````````````````
 * You must have a VPS OR Dedicated Server with Linux 64 bit. For small/test sites, Some shared hosting may work IF the requirements above are installed AND you can change the PHP settings.
 * Bare LAMP Linux server with FFMPEG & mplayer + Mencoder works fine.
 * Cpanel is optional and works fine.
