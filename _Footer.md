@@ -1,0 +1,3 @@
+<br><br><center>You Can Help Support Free Open Source Sites Like This, Just Donate Any LiteCoins To - <br><a href="bitcoin:LSNpxsXTPH1a4YaeVjqQwGyu1fNea8dSLV">LSNpxsXTPH1a4YaeVjqQwGyu1fNea8dSLV</a><br>
+    You Can Help To Keep This Site Going, Just Donate Any BitCoins To - <br><a href="bitcoin:3Amhpt1v3jT5NYV7vdjx8PNUcsH4ccrn79">3Amhpt1v3jT5NYV7vdjx8PNUcsH4ccrn79</a><br>
+    This Site Free Open Source Site Is Powered by <a class="copy" href="https://github.com/zelda180/FreeTubeSite" target="_blank">FreeTubeSite ;)</a></center>
