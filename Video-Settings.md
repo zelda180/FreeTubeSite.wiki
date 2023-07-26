@@ -22,8 +22,12 @@
 </a>
 <blockquote>
     <small>
-        Values: MP4/FLV<br>
-        Uploaded videos will convert to the selected format.
+        Values: MP4/WEBM<br>
+        Uploaded videos will convert to the selected format.<br><br>
+        
+        **Webm** is smaller size, more web friendly and royalty free. HOWEVER users using the mobile version of Apple Safari on iPhones and iPads and Internet Explorer need to download additional software to play webm videos in their browser. Chrome, Chromium, Firefox and Opera play webm videos natively.<br><br>
+
+        **MP4** has better video quality and most browsers will play mp4 video with no additional software but are larger in size and are not royalty free.
     </small>
 </blockquote> -->
 
@@ -31,7 +35,14 @@
     <h3>Video Processing:</h3>
 </a>
 <blockquote>
-    <small>Values: Batch Processing/ Realtime Processing/ Background Processing</small>
+    <small>
+        Values: Batch Processing/ Realtime Processing/ Background Processing<br>
+        Choose when the uploaded videos to your site gets converted.<br><br>
+
+        **Batch Processing** - Videos will be converted in bulk.<br>
+        **Realtime Processing** - Videos will be converted after user has uploaded  the video but user will have to wait for the video to be converted.<br>
+        **Background Processing** - Videos will be converted after upload, but user dose not have to wait for video to be converted.
+    </small>
 </blockquote>
 
 <a href="#tool_video_thumb" id="tool_video_thumb">
@@ -39,8 +50,8 @@
 </a>
 <blockquote>
     <small>
-        Values: mplayer/ ffmpeg<br>
-        You can select here to create thumbnail with which command.
+        Values: mplayer/ffmpeg<br>
+        You can have the video thumbnails be created with mplayer (if your server has mplayer installed), or FFmpeg.
     </small>
 </blockquote>
 
@@ -65,12 +76,12 @@
 </blockquote>
 
 <a href="#video_flv_delete" id="video_flv_delete">
-    <h3>Delete FLV from Server:</h3>
+    <h3>Delete Videos From Server:</h3>
 </a>
 <blockquote>
     <small>
         Values: Yes/No<br>
-        If multi server is enabled, video will get converted to FLV, then get uploaded to remote server. If "Delete FLV from Server:" is set to YES, FLV video will will get deleted from local server.
+        If multi server is enabled, videos will get converted, then get uploaded to the remote server. If "Delete Videos from Server:" is set to YES, videos will get deleted from local server.
     </small>
 </blockquote>
 
