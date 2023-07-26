@@ -24,10 +24,8 @@
     <small>
         Values: MP4/WEBM<br>
         Uploaded videos will convert to the selected format.<br><br>
-        
-        **Webm** is smaller size, more web friendly and royalty free. HOWEVER users using the mobile version of Apple Safari on iPhones and iPads and Internet Explorer need to download additional software to play webm videos in their browser. Chrome, Chromium, Firefox and Opera play webm videos natively.<br><br>
-
-        **MP4** has better video quality and most browsers will play mp4 video with no additional software but are larger in size and are not royalty free.
+        <b>Webm</b> is smaller size, more web friendly and royalty free. HOWEVER users using the mobile version of Apple Safari on iPhones and iPads and Internet Explorer need to download additional software to play webm videos in their browser. Chrome, Chromium, Firefox and Opera play webm videos natively.<br><br>
+        <b>MP4</b> has better video quality and most browsers will play mp4 video with no additional software but are larger in size and are not royalty free.
     </small>
 </blockquote> -->
 
@@ -36,12 +34,11 @@
 </a>
 <blockquote>
     <small>
-        Values: Batch Processing/ Realtime Processing/ Background Processing<br>
+        Values: Batch Processing/Realtime Processing/Background Processing<br>
         Choose when the uploaded videos to your site gets converted.<br><br>
-
-        **Batch Processing** - Videos will be converted in bulk.<br>
-        **Realtime Processing** - Videos will be converted after user has uploaded  the video but user will have to wait for the video to be converted.<br>
-        **Background Processing** - Videos will be converted after upload, but user dose not have to wait for video to be converted.
+        <b>Batch Processing:</b> Videos will be converted in bulk.<br>
+        <b>Realtime Processing:</b> Videos will be converted after user has uploaded  the video but user will have to wait for the video to be converted.<br>
+        <b>Background Processing:</b> Videos will be converted after upload, but user dose not have to wait for video to be converted.
     </small>
 </blockquote>
 
