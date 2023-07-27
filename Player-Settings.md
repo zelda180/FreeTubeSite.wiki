@@ -73,6 +73,8 @@
     <small>
         Value: http://www.yourdomain.com<br>
         Set the URL that your video logo will take your visitors to when they watch a video.
+    </small>
+</blockquote>
 
 <a href="#watermark_image_location" id="watermark_image_location">
     <h3>Watermark Image Location:</h3>
