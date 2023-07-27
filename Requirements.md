@@ -1,4 +1,4 @@
-====================================================================<BR>
+====================================================================<br>
 ## **FreeTubeSite Requirements**
 
 * PHP 7.1.8 or higher
@@ -20,7 +20,9 @@ AllowOverride All
 * mplayer + Mencoder (http://www.mplayerhq.hu/design7/dload.html) *Optional But Recommended*
 
 ====================================================================<br>
-## **PHP Configuration** *Most PHP Installs Do Not Need To Be Changed And Will Work Fine*
+## **PHP Configuration**
+
+Most PHP Installs Do Not Need To Be Changed And Will Work Fine.
 
 * safe_mode = off
 * register_globals = off
